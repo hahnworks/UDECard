@@ -28,7 +28,7 @@ along with this program.  If not, see <https://www.gnu.org/licenses/>.
     "UDECard Parser " VERSION "\n"                                          \
     "by Alexander Hahn\n(github.com/hahnworks)\n\n"                         \
                                                                             \
-    "Copyright (C) 2025-2026\n"                                                  \
+    "Copyright (C) 2025-2026\n"                                             \
     "Alexander Hahn\n\n"                                                    \
     "This program is free software: you can redistribute it and/or modify " \
     "it under the terms of the GNU General Public License as published by " \
