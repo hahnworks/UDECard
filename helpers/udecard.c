@@ -235,8 +235,10 @@ UDECardLoadingResult udecard_load_from_nfc_device(UDECard* udecard, NfcDevice* n
 
 UDECardLoadingResult udecard_load_from_path(UDECard* udecard, FuriString* path) {
     NfcDevice* nfc_device = nfc_device_alloc();
-    if(!nfc_device_load(nfc_device, furi_string_get_cstr(path)))
+    if(!nfc_device_load(nfc_device, furi_string_get_cstr(path))) {
+        nfc_device_free(nfc_device);
         return udecard->loading_result = UDECardLoadingResultErrorNotNFC;
+    }
 
     if((udecard->loading_result = udecard_load_from_nfc_device(udecard, nfc_device)) !=
        UDECardLoadingResultSuccess) {
