@@ -59,7 +59,7 @@ Given that the university also issues library cards which cannot be used for pay
 > See [below](#can-i-perform-modifications-to-my-card-with-this-application-eg-changing-my-balance) why.
 
 The balance is saved as three bytes (`byte[0]`,`byte[1]`,`byte[2]`), with the bytes located in Sector 3 Block 0 at positions 2,3 and 4 and at Sector 3 Block 1 at positions 7,8,9.
-The balance is stored as euro cents and can be calculated by `byte[0] << 8 + byte[1]`.
+The balance is stored as euro cents and can be calculated by `(byte[0] << 8) + byte[1]`.
 The third byte `byte[2]` is a check byte, which is simply the XOR of `byte[0]` and `byte[1]`.
 
 ## Transaction Count
